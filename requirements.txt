@@ -1,0 +1,13 @@
+# Core
+numpy==1.26.4
+Pillow==10.2.0
+imutils==0.5.4
+
+# Computer Vision
+opencv-contrib-python==4.9.0.80
+scikit-image==0.24.0
+
+# Optional AI/CV libraries (comment out if not needed)
+ultralytics==8.3.27
+mediapipe==0.10.10
+facenet-pytorch==2.6.0
